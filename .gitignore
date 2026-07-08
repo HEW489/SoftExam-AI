@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+
+output/
+checkpoint/
+books/
+
+*.log
+
+.DS_Store
+Thumbs.db
